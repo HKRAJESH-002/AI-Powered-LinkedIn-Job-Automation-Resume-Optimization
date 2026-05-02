@@ -1,3 +1,4 @@
+<img width="1539" height="595" alt="image" src="https://github.com/user-attachments/assets/6c93070f-9088-4dd5-b2e9-9d4df39a6b94" />
 ## 📌 Title
 AI-Powered LinkedIn Job Automation & Resume Optimization
 
